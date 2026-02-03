@@ -26,16 +26,16 @@ add_filter('body_class', function($classes) {
 <section class="featured-gallery-section">
     <div class="gallery-container">
         <div class="gallery-header">
-            <h2><?php bloginfo('name'); ?> - <?php bloginfo('description'); ?></h2>
-            <p class="gallery-subtitle">Discover our latest work and inspiration</p>
+            <h2>Premium Solutions for Your Success</h2>
+            <p class="gallery-subtitle">Explore innovative strategies and exceptional results that drive business growth</p>
         </div>
         <div class="featured-gallery">
             <div class="gallery-item">
                 <div class="gallery-overlay">
                     <div class="overlay-content">
-                        <h3><?php bloginfo('name'); ?></h3>
-                        <p><?php bloginfo('description'); ?></p>
-                        <a href="#" class="gallery-btn">Explore More</a>
+                        <h3>Discover Excellence</h3>
+                        <p>Unlock innovative solutions tailored to your business needs and aspirations</p>
+                        <a href="#" class="gallery-btn">Learn More</a>
                     </div>
                 </div>
                 <img src="<?php echo esc_url(get_template_directory_uri() . '/../images/image2.png'); ?>" alt="Featured">
@@ -56,7 +56,7 @@ $featured_query = new WP_Query($featured_args);
 
 if ($featured_query->have_posts()) {
     echo '<section class="featured-posts">';
-    echo '<h2>Latest Articles</h2>';
+    echo '<h2>Featured Insights & Resources</h2>';
     echo '<div class="featured-grid">';
     
     while ($featured_query->have_posts()) {

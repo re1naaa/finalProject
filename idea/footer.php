@@ -28,7 +28,10 @@
                     );
                     ?>
                 </nav>
-                <p>&copy; <?php echo esc_html(date('Y')); ?> <?php bloginfo('name'); ?>. <?php esc_html_e('All rights reserved.', 'blog-cms-pro'); ?></p>
+                <div class="footer-content">
+                    <p>&copy; <?php echo esc_html(date('Y')); ?> <?php bloginfo('name'); ?>. All rights reserved.</p>
+                    <p class="footer-tagline">Elevating excellence through innovation and expertise</p>
+                </div>
             </div><!-- .site-info -->
         </footer><!-- #colophon -->
     </div><!-- #page -->

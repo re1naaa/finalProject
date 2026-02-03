@@ -16,24 +16,24 @@
     <link rel="profile" href="https://gmpg.org/xfn/11">
     <style>
         /* Quick navbar reset and styles */
-        .navbar { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 0; margin: 0; position: relative; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        .navbar-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
-        .navbar-brand { display: flex; align-items: center; gap: 1rem; }
-        .navbar-brand .site-title { margin: 0; font-size: 2rem; font-weight: 700; color: white; text-decoration: none; }
+        .navbar { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 0; margin: 0; position: relative; z-index: 1000; box-shadow: 0 4px 20px rgba(102,126,234,0.3); }
+        .navbar-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; }
+        .navbar-brand { display: flex; align-items: center; gap: 1.5rem; }
+        .navbar-brand .site-title { margin: 0; font-size: 2.2rem; font-weight: 800; color: white; text-decoration: none; letter-spacing: -0.5px; }
         .navbar-brand a { color: white; text-decoration: none; }
         .navbar-menu { display: flex; list-style: none; margin: 0; padding: 0; gap: 0; }
         .navbar-menu > li { position: relative; margin: 0; }
-        .navbar-menu > li > a { display: block; color: white; text-decoration: none; padding: 1rem 1.5rem; font-weight: 500; }
-        .navbar-menu > li > a:hover { background-color: rgba(255,255,255,0.1); }
-        .navbar-menu ul { display: none; position: absolute; top: 100%; left: 0; background: #5568d3; list-style: none; padding: 0.5rem 0; margin: 0; min-width: 200px; }
+        .navbar-menu > li > a { display: block; color: white; text-decoration: none; padding: 1.2rem 1.8rem; font-weight: 600; transition: all 0.3s ease; }
+        .navbar-menu > li > a:hover { background-color: rgba(255,255,255,0.15); border-radius: 6px; }
+        .navbar-menu ul { display: none; position: absolute; top: 100%; left: 0; background: rgba(82,64,153,0.98); list-style: none; padding: 0.5rem 0; margin: 0; min-width: 220px; border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
         .navbar-menu li:hover > ul { display: block; }
-        .navbar-menu ul li a { display: block; color: white; text-decoration: none; padding: 0.8rem 1.5rem; }
-        .navbar-menu ul li a:hover { background-color: rgba(255,255,255,0.15); }
+        .navbar-menu ul li a { display: block; color: white; text-decoration: none; padding: 0.9rem 1.8rem; transition: all 0.3s ease; }
+        .navbar-menu ul li a:hover { background-color: rgba(255,255,255,0.15); padding-left: 2.2rem; }
         .navbar-toggler { display: none; flex-direction: column; background: none; border: none; cursor: pointer; padding: 0.5rem; z-index: 1001; }
-        .toggler-icon { width: 25px; height: 3px; background-color: white; margin: 4px 0; transition: all 0.3s ease; display: block; }
-        .navbar-toggler.active .toggler-icon:nth-child(1) { transform: rotate(45deg) translate(9px, 9px); }
+        .toggler-icon { width: 28px; height: 3px; background-color: white; margin: 5px 0; transition: all 0.3s ease; border-radius: 2px; display: block; }
+        .navbar-toggler.active .toggler-icon:nth-child(1) { transform: rotate(45deg) translate(10px, 10px); }
         .navbar-toggler.active .toggler-icon:nth-child(2) { opacity: 0; }
-        .navbar-toggler.active .toggler-icon:nth-child(3) { transform: rotate(-45deg) translate(8px, -8px); }
+        .navbar-toggler.active .toggler-icon:nth-child(3) { transform: rotate(-45deg) translate(9px, -9px); }
         .navbar-collapse { display: flex; flex: 1; justify-content: flex-end; }
         @media (max-width: 768px) {
             .navbar-toggler { display: flex; }
@@ -41,8 +41,8 @@
             .navbar-collapse.show { max-height: 500px; }
             .navbar-menu { flex-direction: column; width: 100%; }
             .navbar-menu > li { width: 100%; }
-            .navbar-menu > li > a { border-bottom: 1px solid rgba(255,255,255,0.1); }
-            .navbar-menu ul { position: static; display: none; background: rgba(255,255,255,0.1); }
+            .navbar-menu > li > a { border-bottom: 1px solid rgba(255,255,255,0.1); border-radius: 0; }
+            .navbar-menu ul { position: static; display: none; background: rgba(255,255,255,0.1); border-radius: 0; }
             .navbar-menu ul.show { display: block; }
         }
     </style>
