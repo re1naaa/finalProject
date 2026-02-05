@@ -9,13 +9,16 @@
 get_header();
 ?>
 
+<?php blog_cms_pro_breadcrumbs(); ?>
+
 <header class="search-header">
     <h1 class="search-title">
         <?php
         /* translators: %s: search query. */
-        printf(esc_html__('Search Results for: %s', 'blog-cms-pro'), '<span>' . get_search_query() . '</span>');
+        printf(esc_html__('Search Results for: %s', 'blog-cms-pro'), '<span>' . esc_html(get_search_query()) . '</span>');
         ?>
     </h1>
+    <p class="search-subtitle"><?php printf(esc_html__('Found %d result(s)', 'blog-cms-pro'), $wp_query->found_posts); ?></p>
 </header><!-- .search-header -->
 
 <?php

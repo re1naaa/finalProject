@@ -54,4 +54,24 @@ add_action('after_setup_theme', function() {
 
     // Add support for responsive embeds
     add_theme_support('responsive-embeds');
+
+    // Register page templates
+    register_theme_feature('page-templates');
 });
+
+/**
+ * Template loader for custom page templates
+ */
+add_filter('template_include', function($template) {
+    $post_id = get_the_ID();
+    
+    if ($post_id) {
+        $page_template = get_post_meta($post_id, '_wp_page_template', true);
+        
+        if ($page_template && file_exists(get_template_directory() . '/' . $page_template)) {
+            return get_template_directory() . '/' . $page_template;
+        }
+    }
+    
+    return $template;
+}, 99);

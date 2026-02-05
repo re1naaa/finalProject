@@ -9,6 +9,8 @@
 get_header();
 ?>
 
+<?php blog_cms_pro_breadcrumbs(); ?>
+
 <?php
 while (have_posts()) :
     the_post();

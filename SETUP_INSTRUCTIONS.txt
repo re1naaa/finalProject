@@ -1,0 +1,66 @@
+===== THEME SETUP INSTRUCTIONS =====
+
+IMPORTANT: After activating this theme, please follow these steps:
+
+1. PAGES WILL BE AUTO-CREATED
+   - When the theme loads, it automatically creates the following pages:
+   * Blog (blog.php template)
+   * About Us (about.php template)
+   * Services (services.php template)
+   * Portfolio (portfolio.php template)
+   * Contact (contact.php template)
+   
+   These pages will appear in your Blog Pages list.
+
+2. NAVIGATION WILL WORK AUTOMATICALLY
+   - Once the pages are created, the navigation menu in the header will automatically link to them
+   - No manual configuration needed!
+
+3. CHANGE YOUR SITE NAME (Optional)
+   - If you want to change "restaurant aurora" to a different name:
+   
+   OPTION A - Using Blog Admin (EASIEST):
+   * Go to Blog Admin > Settings > General
+   * Change "Site Title" field to your preferred name (e.g., "My Professional Site", "Digital Agency", etc.)
+   * Click Save Changes
+   
+   OPTION B - Using Code (in functions.php):
+   * Find this line in functions.php around line 175:
+      // return 'My Professional Site';
+   * Uncomment it and replace 'My Professional Site' with your desired name
+   * Change the line to:
+      return 'Your Site Name Here';
+   
+   RECOMMENDATION: Use Option A (Blog Admin) - it's easier and doesn't require editing files.
+
+4. VERIFY EVERYTHING WORKS
+   - Refresh your website
+   - Click each navigation link to confirm pages display correctly
+   - All pages should load and show their respective content
+
+5. CUSTOMIZE PAGE CONTENT
+   - Go to Blog Admin > Pages
+   - Click on each page to edit its content
+   - Add your own text, images, and content
+   - The template layout will remain consistent
+
+TEMPLATE FILES CREATED:
+- blog.php - Blog listing page with post grid
+- about.php - About Us page with company info and values
+- services.php - Services page with 6 service cards
+- portfolio.php - Portfolio page with project showcase
+- contact.php - Contact page with form and info
+
+STYLING:
+- All pages use the professional purple/pink gradient theme
+- Responsive design for mobile, tablet, and desktop
+- Smooth animations and hover effects
+- Professional button styles and typography
+
+If you experience any issues:
+1. Clear Blog cache (if using caching plugin)
+2. Deactivate and reactivate the theme
+3. Check Blog Settings > Permalinks - make sure it's not set to "Plain"
+   (recommend using "Post name" permalink structure)
+
+Good to go! Start customizing your site now.

@@ -11,6 +11,10 @@
         <h2 class="entry-title">
             <a href="<?php the_permalink(); ?>" rel="bookmark"><?php the_title(); ?></a>
         </h2>
+        <div class="entry-meta-header">
+            <span class="post-date"><time datetime="<?php echo esc_attr(get_the_date('c')); ?>"><?php echo esc_html(get_the_date()); ?></time></span>
+            <span class="post-author"><?php the_author_posts_link(); ?></span>
+        </div>
     </header><!-- .entry-header -->
 
     <?php if (has_post_thumbnail()) : ?>
@@ -22,14 +26,12 @@
     <?php endif; ?>
 
     <div class="meta-info">
-        <p><?php esc_html_e('Posted on', 'blog-cms-pro'); ?> <time datetime="<?php echo esc_attr(get_the_date('c')); ?>"><?php echo esc_html(get_the_date()); ?></time> <?php esc_html_e('by', 'blog-cms-pro'); ?> <?php the_author_posts_link(); ?></p>
-        
         <?php if (has_category()) : ?>
-            <p><?php esc_html_e('Categories:', 'blog-cms-pro'); ?> <?php the_category(', '); ?></p>
+            <p class="meta-categories"><strong><?php esc_html_e('Categories:', 'blog-cms-pro'); ?></strong> <?php the_category(', '); ?></p>
         <?php endif; ?>
         
         <?php if (has_tag()) : ?>
-            <p><?php esc_html_e('Tags:', 'blog-cms-pro'); ?> <?php the_tags('', ', '); ?></p>
+            <p class="meta-tags"><strong><?php esc_html_e('Tags:', 'blog-cms-pro'); ?></strong> <?php the_tags('', ', '); ?></p>
         <?php endif; ?>
     </div><!-- .meta-info -->
 
